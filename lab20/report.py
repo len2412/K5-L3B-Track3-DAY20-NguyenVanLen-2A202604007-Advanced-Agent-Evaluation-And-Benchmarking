@@ -20,15 +20,15 @@ def _table(rows: list[dict], cols: list[str]) -> str:
 
 
 def render_report() -> str:
-    pre = json.loads((REPORTS / "preflight.json").read_text())
+    pre = json.loads((REPORTS / "preflight.json").read_text(encoding="utf-8"))
     stats = read_csv(REPORTS / "audit_label_stats.csv")
-    excl = json.loads((REPORTS / "audit_exclusions.json").read_text())
+    excl = json.loads((REPORTS / "audit_exclusions.json").read_text(encoding="utf-8"))
     adj = read_csv(REPORTS / "audit_adjudication.csv")
     ofat_rows = read_csv(REPORTS / "ofat_attribution.csv")
-    comment = (REPORTS / "ofat_commentary.md").read_text().strip()
-    base = json.loads((REPORTS / "baseline_metrics.json").read_text())
+    comment = (REPORTS / "ofat_commentary.md").read_text(encoding="utf-8").strip()
+    base = json.loads((REPORTS / "baseline_metrics.json").read_text(encoding="utf-8"))
     prio = read_csv(REPORTS / "failure_priority.csv")
-    man = yaml.safe_load((ROOT / "baseline_manifest.yaml").read_text())
+    man = yaml.safe_load((ROOT / "baseline_manifest.yaml").read_text(encoding="utf-8"))
     rel, econ, meta = base["reliability"], base["economics"], base["metadata"]
     fb = pre["fallback"]
 

@@ -1,0 +1,8 @@
+run,harness,simulator,model,changed_factor,task_set_sha256,trials,passes,pass_1,delta_passes,delta_pass_1,attribution
+Run 0 (Local),team,local,team,,7bb4a7d6935012bb6d90cf664a89161de8c853daf7329fc1fa4aaa7a2b13a276,100,43,0.43,,,
+Run 1,ref,local,team,harness,7bb4a7d6935012bb6d90cf664a89161de8c853daf7329fc1fa4aaa7a2b13a276,100,67,0.67,24,0.24,Δ_Harness
+Run 2,ref,ref,team,simulator,7bb4a7d6935012bb6d90cf664a89161de8c853daf7329fc1fa4aaa7a2b13a276,100,74,0.74,7,0.07,Δ_Simulator
+Run 3 (Ref),ref,ref,ref,model,7bb4a7d6935012bb6d90cf664a89161de8c853daf7329fc1fa4aaa7a2b13a276,100,90,0.9,16,0.16,Δ_Model
+Gap (Run 3 - Run 0),,,,,,,,,47,0.47,
+Reference (GV),,,,,7bb4a7d6935012bb6d90cf664a89161de8c853daf7329fc1fa4aaa7a2b13a276,100,90,0.9,,,
+Replication residual (Ref - Run 3),,,,,,,,,0,0.0,

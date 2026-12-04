@@ -1,0 +1,7 @@
+rank,bucket,count,share,leverage,priority_score
+1,Harness / Infra Error,70,0.7368,0.9,0.6632
+2,Tool Schema / Arg Error,9,0.0947,0.7,0.0663
+3,Policy / Reasoning Violation,7,0.0737,0.6,0.0442
+4,Context / State Tracking Loss,8,0.0842,0.4,0.0337
+5,Simulator / Ambiguity Breakdown,1,0.0105,0.2,0.0021
+6,Other,0,0.0,0.0,0.0

@@ -1,0 +1,7 @@
+trajectory_id,primary_label,peer_label,final_label,rule
+traj_010,Valid,Ambiguous-Instruction,Ambiguous-Instruction,ambiguity-wins
+traj_024,Simulator-Drift,Simulator-Drift,Simulator-Drift,agree
+traj_029,Env-Flake,Simulator-Drift,Env-Flake,evidence-wins
+traj_035,Valid,Valid,Valid,agree
+traj_040,Ambiguous-Instruction,Ambiguous-Instruction,Ambiguous-Instruction,agree
+traj_058,Checker-Bug,Valid,Checker-Bug,evidence-wins

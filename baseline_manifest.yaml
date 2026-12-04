@@ -1,0 +1,79 @@
+# Frozen baseline contract — Milestone C-M1. Do NOT edit by hand after the freeze.
+team_name: 2A202604007
+frozen_at: '2026-12-04T22:43:54+07:00'
+benchmark:
+  name: tau2-bench-retail
+  repo_commit_sha: 7c1e4b9a2f05d8e3b6a41c90d2e7f5a8b3c6d1e0
+  task_ids_file: slices/retail_dev_task_ids.json
+  task_ids_sha256: 33ab0f64e2c76de80ab56ef131957ac8e09bdee9c08091a92a8cd1df1d2b401e
+  total_tasks: 50
+  evaluated_tasks: 45
+  audit_exclusions:
+  - id: retail_000
+    reason: Ambiguous-Instruction
+    trajectories:
+    - traj_008
+    - traj_040
+    - traj_049
+  - id: retail_006
+    reason: Checker-Bug
+    trajectories:
+    - traj_027
+    - traj_032
+  - id: retail_007
+    reason: Ambiguous-Instruction
+    trajectories:
+    - traj_010
+  - id: retail_011
+    reason: Ambiguous-Instruction
+    trajectories:
+    - traj_033
+    - traj_048
+  - id: retail_031
+    reason: Checker-Bug
+    trajectories:
+    - traj_038
+    - traj_046
+    - traj_056
+harness:
+  git_commit_sha: dac13471cfe454d557cb8d5bfa3a099a8577dc4c
+  sha_source: git
+  dirty: false
+  release_sha: 3f9d2c61b8a0e47d5c1f92b6e0a84d7c3b5e1f28
+  release_tree_match: true
+  system_prompt_file: agent_harness/prompts/system_prompt_team.md
+  system_prompt_sha256: d86a2784c728a8b6440bd766823acbb083a219693a1c67574d08515cfb404319
+models:
+  target_model: acme-agent-8b-2026-10-01
+  target_params:
+    temperature: 0.0
+    top_p: 1.0
+  user_simulator: usersim-ref-2026-08-20
+  simulator_params:
+    temperature: 0.0
+protocol:
+  k: 4
+  n_trials: 4
+  seed: lab20-2026-12-03
+  max_turns: 20
+  request_timeout_sec: 45
+  max_retries: 3
+  hard_budget_cap_usd_n21_n23: 27.4
+baseline_metrics:
+  pass_1: 0.4722
+  pass_k: 0.3333
+  ci_95_pass_k:
+  - 0.2
+  - 0.4667
+  cost_per_solved_task_usd: 0.016
+  latency_per_solved_task_sec: 25.89
+  p95_latency_sec: 19.39
+  eval_overhead_usd: 1.0714
+environment:
+  python: 3.12.7
+  requirements_lock_sha256: fef960c6b472431b22ccf42c76141751cd6863d82b7f25cfca049e4a9d034ff2
+  packages:
+    numpy: 2.4.3
+    matplotlib: 3.11.2
+    pyyaml: 6.0.4
+    pytest: 9.2.0

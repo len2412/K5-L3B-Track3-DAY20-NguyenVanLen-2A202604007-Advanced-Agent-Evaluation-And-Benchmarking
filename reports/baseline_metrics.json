@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "domain": "tau2-bench-retail",
+    "benchmark_commit_sha": "7c1e4b9a2f05d8e3b6a41c90d2e7f5a8b3c6d1e0",
+    "N": 45,
+    "k": 4,
+    "n": 4,
+    "simulator": "usersim-ref-2026-08-20",
+    "config": {
+      "harness": "team",
+      "simulator": "ref",
+      "model": "team"
+    },
+    "runner_spent_usd": 2.435084
+  },
+  "reliability": {
+    "N_tasks": 45,
+    "n_trials": 4,
+    "k": 4,
+    "pass_1": 0.4722222222222222,
+    "pass_1_wilson_ci": [
+      0.4006355666587238,
+      0.5449697387813657
+    ],
+    "pass_1_bootstrap_ci": [
+      0.3388888888888889,
+      0.6
+    ],
+    "pass_k": 0.3333333333333333,
+    "pass_k_bootstrap_ci": [
+      0.2,
+      0.4666666666666667
+    ],
+    "pass_curve": {
+      "1": 0.4722222222222222,
+      "2": 0.41481481481481475,
+      "3": 0.37222222222222223,
+      "4": 0.3333333333333333
+    }
+  },
+  "economics": {
+    "n_attempts": 190,
+    "n_trials": 180,
+    "n_solved": 85,
+    "agent_cost_total_usd": 1.3636494,
+    "eval_overhead_usd": 1.071435,
+    "cost_per_solved_task_usd": 0.016042934117647057,
+    "wall_clock_total_sec": 2200.772,
+    "latency_per_solved_task_sec": 25.891435294117645,
+    "p50_latency_sec": 12.618,
+    "p95_latency_sec": 19.3938,
+    "full_run_cost_usd": 2.4350844
+  },
+  "other_share": 0.0,
+  "top2": [
+    "Harness / Infra Error",
+    "Tool Schema / Arg Error"
+  ]
+}

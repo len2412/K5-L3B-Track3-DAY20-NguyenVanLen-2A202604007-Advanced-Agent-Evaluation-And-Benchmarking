@@ -1,0 +1,37 @@
+{
+  "pin": {
+    "commit_sha": "7c1e4b9a2f05d8e3b6a41c90d2e7f5a8b3c6d1e0",
+    "expected_tree_sha256": "f41886b8be0205b274a468e4d9ea99b06daba5f0dffad63c1af2b993ed8d41ad",
+    "computed_tree_sha256": "f41886b8be0205b274a468e4d9ea99b06daba5f0dffad63c1af2b993ed8d41ad",
+    "ok": true
+  },
+  "harness_pin": {
+    "release_sha": "3f9d2c61b8a0e47d5c1f92b6e0a84d7c3b5e1f28",
+    "expected_tree_sha256": "6acc0359ba337800a7d7b87cb2275d1db4e79aec0a4f1cac52823250099e88f2",
+    "computed_tree_sha256": "6acc0359ba337800a7d7b87cb2275d1db4e79aec0a4f1cac52823250099e88f2",
+    "ok": true
+  },
+  "lockfile": {
+    "ok": true,
+    "python": "3.12.7",
+    "packages": {
+      "numpy": "2.4.3",
+      "matplotlib": "3.11.2",
+      "pyyaml": "6.0.4",
+      "pytest": "9.2.0"
+    },
+    "mismatches": []
+  },
+  "checksums": {
+    "retail_dev_task_ids.json": true,
+    "bfcl_fallback_task_ids.json": true,
+    "reference_score.json": true
+  },
+  "guardrail_problems": [],
+  "pilot_problems": [],
+  "fallback": {
+    "use_bfcl_fallback": false,
+    "reason": "Longest simulator failure streak was 12.0 min (limit 15.0 min)."
+  },
+  "ok": true
+}

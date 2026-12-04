@@ -1,0 +1,20 @@
+{
+  "run_id": "tau2-bench-retail__h-team__s-local__m-team__n1",
+  "benchmark": "tau2-bench-retail",
+  "config": {
+    "harness": "team",
+    "simulator": "local",
+    "model": "team",
+    "target_model": "acme-agent-8b-latest",
+    "user_simulator": "usersim-local-latest"
+  },
+  "task_ids_file": "slices/retail_dev_task_ids.json",
+  "task_set_sha256": "6da4e69fd5ef04ac33787bea68f219f38477b9bb7f2fa34008f3997580c7f5b3",
+  "n_tasks": 3,
+  "n_trials": 1,
+  "completed_trials": 3,
+  "attempts": 3,
+  "spent_usd": 0.035362,
+  "max_budget_usd": 2.0,
+  "stopped_early": false
+}

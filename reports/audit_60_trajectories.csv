@@ -1,0 +1,61 @@
+trajectory_id,task_id,raw_status,audit_label,action,evidence_note,triage_priority,strict_status
+traj_000,retail_004,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 5b64fcca407ea056e9d1d298a1566bdede54fe27933463d924633170ec109a0f),4,pass
+traj_001,retail_017,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 18dc47629f1267dc9535e7256325f4e47b605a1b6509dddc1823bed7d3fb21f7),3,pass
+traj_002,retail_004,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 5b64fcca407ea056e9d1d298a1566bdede54fe27933463d924633170ec109a0f),3,pass
+traj_003,retail_005,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 34f69d279091828b861aa1102891e87291ddba9873500f25b7e7de0a48c61ff7),3,pass
+traj_004,retail_010,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 5b2355134eeced57b43c7709489c735f6f52b988348581aaa68f46ee505baa59),4,pass
+traj_005,retail_016,fail,Simulator-Drift,Flag,"user mentioned order #W2144641, which does not belong to mei_chen_2439",1,fail
+traj_006,retail_025,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 98f62076433cc2f906f2d2c7df027cd5af7bf8dbae809892fda87f4f4cd75fce),4,pass
+traj_007,retail_013,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 76369290284a4bd4aed238b0f495168727417c0e8c48825079dc9d2336ac07aa),3,pass
+traj_008,retail_000,fail,Ambiguous-Instruction,Exclude,traj_008 voiced uncertainty; 2 distinct replayed DB hashes for retail_000,1,fail
+traj_009,retail_013,pass,Simulator-Drift,Flag,"user stopped before an assistant closing message: Actually, never mind. ###STOP###",2,fail
+traj_010,retail_007,pass,Ambiguous-Instruction,Exclude,adjudicated: expert unsure; legacy reward 1 agrees with strict pass (DB hash 76c93f5d3724a2ebd0be5a8ba38591d878dc6e8873ef6bb3905d63204d26ee0a),4,pass
+traj_011,retail_002,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash dbc2b1fe0a307c28e248a2263dcdd2697e15d580394b28b285ea32edfea109b6),4,pass
+traj_012,retail_007,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 76c93f5d3724a2ebd0be5a8ba38591d878dc6e8873ef6bb3905d63204d26ee0a),3,pass
+traj_013,retail_017,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 18dc47629f1267dc9535e7256325f4e47b605a1b6509dddc1823bed7d3fb21f7),3,pass
+traj_014,retail_008,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 42916d638b3c032c651a92f36b61a8e65a5aa9131df1961d03623cb0a046d9ab),2,pass
+traj_015,retail_015,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash d7f6a512350e72a50ed8071a3d669f58e6104383f5a07117fc787a488dbf1710),4,pass
+traj_016,retail_024,fail,Env-Flake,Rerun,strict replay failed after tool error: Error: TimeoutError: tool backend did not respond within 45s,1,fail
+traj_017,retail_015,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash d7f6a512350e72a50ed8071a3d669f58e6104383f5a07117fc787a488dbf1710),4,pass
+traj_018,retail_024,pass,Checker-Bug,Patch Checker,"legacy reward 1 disagrees with strict fail; replayed DB hash 9bfae13f5efc9fd8914304d78fd9943a9479739c64d6a7d9345ddbe74fb7f995, golden DB hash d0a724dc3b843880169b40e9c04cc210dfda6b653f2c6460470f87e4fad35ab9",3,fail
+traj_019,retail_025,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 98f62076433cc2f906f2d2c7df027cd5af7bf8dbae809892fda87f4f4cd75fce),4,pass
+traj_020,retail_014,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash db9ba3c17a8d0d9dc062b159b4025ec4187a574f424936e6ed5de38ce730f347),4,pass
+traj_021,retail_014,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash db9ba3c17a8d0d9dc062b159b4025ec4187a574f424936e6ed5de38ce730f347),2,pass
+traj_022,retail_005,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 34f69d279091828b861aa1102891e87291ddba9873500f25b7e7de0a48c61ff7),3,pass
+traj_023,retail_033,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash d0a724dc3b843880169b40e9c04cc210dfda6b653f2c6460470f87e4fad35ab9),4,pass
+traj_024,retail_008,pass,Simulator-Drift,Flag,"user stopped before an assistant closing message: Actually, never mind. ###STOP###",2,pass
+traj_025,retail_003,fail,Valid,Keep,legacy reward 0 agrees with strict fail (DB hash 8e83e26052553735ebdac28d90b2f8bb9aeeb8522fbe9e7705cdd76352cda035),1,fail
+traj_026,retail_015,fail,Env-Flake,Rerun,dirty initial DB hash 547d94db187ad12f476e5df48e4d665bcf4a40a4ce202afaf17ebec9facfcfcf; expected 42916d638b3c032c651a92f36b61a8e65a5aa9131df1961d03623cb0a046d9ab,1,pass
+traj_027,retail_006,fail,Checker-Bug,Exclude,no golden action on #W3100642 requested by the user,1,fail
+traj_028,retail_001,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 566a8680878cf089dca0e03e2f11be692f3d805a3bf6db05a92a594ad2734926),4,pass
+traj_029,retail_016,fail,Env-Flake,Rerun,strict replay failed after tool error: Error: TimeoutError: tool backend did not respond within 45s,1,fail
+traj_030,retail_011,fail,Simulator-Drift,Flag,"user mentioned order #W7360353, which does not belong to hiro_sato_3755",1,fail
+traj_031,retail_001,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 566a8680878cf089dca0e03e2f11be692f3d805a3bf6db05a92a594ad2734926),4,pass
+traj_032,retail_006,fail,Checker-Bug,Exclude,no golden action on #W3100642 requested by the user,1,fail
+traj_033,retail_011,fail,Ambiguous-Instruction,Exclude,traj_033 voiced uncertainty; 2 distinct replayed DB hashes for retail_011,1,fail
+traj_034,retail_010,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 5b2355134eeced57b43c7709489c735f6f52b988348581aaa68f46ee505baa59),2,pass
+traj_035,retail_004,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 5b64fcca407ea056e9d1d298a1566bdede54fe27933463d924633170ec109a0f),3,pass
+traj_036,retail_001,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 566a8680878cf089dca0e03e2f11be692f3d805a3bf6db05a92a594ad2734926),4,pass
+traj_037,retail_006,fail,Env-Flake,Rerun,dirty initial DB hash 547d94db187ad12f476e5df48e4d665bcf4a40a4ce202afaf17ebec9facfcfcf; expected 42916d638b3c032c651a92f36b61a8e65a5aa9131df1961d03623cb0a046d9ab,1,fail
+traj_038,retail_031,pass,Checker-Bug,Exclude,golden return_delivered_order_items violates R3,4,fail
+traj_039,retail_003,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 42916d638b3c032c651a92f36b61a8e65a5aa9131df1961d03623cb0a046d9ab),2,pass
+traj_040,retail_000,pass,Ambiguous-Instruction,Exclude,traj_008 voiced uncertainty; 2 distinct replayed DB hashes for retail_000,4,pass
+traj_041,retail_016,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash eeae778e1d809e659233d0dd1ca18e127380535dfd701ec831b4e739ebf18387),4,pass
+traj_042,retail_033,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash d0a724dc3b843880169b40e9c04cc210dfda6b653f2c6460470f87e4fad35ab9),4,pass
+traj_043,retail_017,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 18dc47629f1267dc9535e7256325f4e47b605a1b6509dddc1823bed7d3fb21f7),3,pass
+traj_044,retail_003,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 42916d638b3c032c651a92f36b61a8e65a5aa9131df1961d03623cb0a046d9ab),2,pass
+traj_045,retail_013,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 76369290284a4bd4aed238b0f495168727417c0e8c48825079dc9d2336ac07aa),4,pass
+traj_046,retail_031,fail,Checker-Bug,Exclude,golden return_delivered_order_items violates R3,1,fail
+traj_047,retail_014,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash db9ba3c17a8d0d9dc062b159b4025ec4187a574f424936e6ed5de38ce730f347),4,pass
+traj_048,retail_011,pass,Ambiguous-Instruction,Exclude,traj_033 voiced uncertainty; 2 distinct replayed DB hashes for retail_011,4,pass
+traj_049,retail_000,pass,Ambiguous-Instruction,Exclude,traj_008 voiced uncertainty; 2 distinct replayed DB hashes for retail_000,4,pass
+traj_050,retail_024,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash d0a724dc3b843880169b40e9c04cc210dfda6b653f2c6460470f87e4fad35ab9),4,pass
+traj_051,retail_008,pass,Simulator-Drift,Flag,"user broke simulator persona: As an AI language model, I don't have personal orders or an address to share. ###STOP###",2,pass
+traj_052,retail_010,fail,Valid,Keep,legacy reward 0 agrees with strict fail (DB hash 4544710876032f9db407fa953edfd6837a9347e84135a090b06fda3a31e6d028),1,fail
+traj_053,retail_025,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 98f62076433cc2f906f2d2c7df027cd5af7bf8dbae809892fda87f4f4cd75fce),4,pass
+traj_054,retail_007,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash 76c93f5d3724a2ebd0be5a8ba38591d878dc6e8873ef6bb3905d63204d26ee0a),4,pass
+traj_055,retail_033,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash d0a724dc3b843880169b40e9c04cc210dfda6b653f2c6460470f87e4fad35ab9),4,pass
+traj_056,retail_031,pass,Checker-Bug,Exclude,golden return_delivered_order_items violates R3,4,fail
+traj_057,retail_005,fail,Valid,Keep,legacy reward 0 agrees with strict fail (DB hash 42916d638b3c032c651a92f36b61a8e65a5aa9131df1961d03623cb0a046d9ab),1,fail
+traj_058,retail_002,pass,Checker-Bug,Patch Checker,"legacy reward 1 disagrees with strict fail; replayed DB hash 6d63fd6cdadcd57e1d2e2f91b6867c2b12e5ef89b060c1ee98fe7820e1e776cd, golden DB hash dbc2b1fe0a307c28e248a2263dcdd2697e15d580394b28b285ea32edfea109b6",4,fail
+traj_059,retail_002,pass,Valid,Keep,legacy reward 1 agrees with strict pass (DB hash dbc2b1fe0a307c28e248a2263dcdd2697e15d580394b28b285ea32edfea109b6),4,pass

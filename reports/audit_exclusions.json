@@ -1,0 +1,46 @@
+{
+  "cohen_kappa_double_audit": 0.3571,
+  "exclusions": [
+    {
+      "id": "retail_000",
+      "reason": "Ambiguous-Instruction",
+      "trajectories": [
+        "traj_008",
+        "traj_040",
+        "traj_049"
+      ]
+    },
+    {
+      "id": "retail_006",
+      "reason": "Checker-Bug",
+      "trajectories": [
+        "traj_027",
+        "traj_032"
+      ]
+    },
+    {
+      "id": "retail_007",
+      "reason": "Ambiguous-Instruction",
+      "trajectories": [
+        "traj_010"
+      ]
+    },
+    {
+      "id": "retail_011",
+      "reason": "Ambiguous-Instruction",
+      "trajectories": [
+        "traj_033",
+        "traj_048"
+      ]
+    },
+    {
+      "id": "retail_031",
+      "reason": "Checker-Bug",
+      "trajectories": [
+        "traj_038",
+        "traj_046",
+        "traj_056"
+      ]
+    }
+  ]
+}
