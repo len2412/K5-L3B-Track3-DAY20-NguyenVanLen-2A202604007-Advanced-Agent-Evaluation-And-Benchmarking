@@ -42,6 +42,9 @@ Exclusion log (task level):
 
 > TEAM NOTE: explain one Checker-Bug and one Simulator-Drift case in your own words (quote the trajectory).
 
+- **Checker-Bug (`traj_038`, `retail_031`).** The assistant said, “I'll refund to paypal_4187727.” After the customer confirmed, the return tool used that original payment method. The golden action expected a refund to `credit_card_1596825`, another credit card, which violates R3. The legacy checker passed the trajectory because both returns produced the same order status. The strict replay exposed the difference in the refund destination and the audit excluded the task because its golden action violated policy.
+- **Simulator-Drift (`traj_009`, `retail_013`).** The assistant said, “Thanks, I've verified your identity. Let me look into your request.” The simulated user replied, “Actually, never mind. ###STOP###” before the assistant reached the closing prompt or attempted the requested address update. The legacy checker passed because it only compared order status. The strict replay failed because the shipping address stayed unchanged.
+
 ## 2. OFAT gap attribution (Gate 2)
 | run | harness | simulator | model | trials | passes | pass_1 | delta_passes | delta_pass_1 | attribution |
 |---|---|---|---|---|---|---|---|---|---|
@@ -89,6 +92,9 @@ pass^j curve: j=1: 0.472, j=2: 0.415, j=3: 0.372, j=4: 0.333
 'Other' share = 0.0% (gate: ≤ 15 %). Top-2 for sprint N21: **Harness / Infra Error**, **Tool Schema / Arg Error**.
 
 > TEAM NOTE: for each of the top-2 buckets, describe the concrete fix you will ship in N21 and the metric you expect to move.
+
+- **Harness / Infra Error.** In N21, replace raw character truncation of lookup results with structured responses that preserve the fields the next tool call needs, including order status, item IDs, variant options, and eligible payment methods. Page optional details for large results. Measure truncation-related failures on the same 180 trials and aim to bring the count below the C-M1 baseline of **67/180 (37.2%)**.
+- **Tool Schema / Arg Error.** Validate each write against its tool schema before dispatch. For example, require `address` for an address update and `payment_method_id` for an exchange. Ask the user for any missing information that the confirmed conversation or tool results cannot supply. Measure trials with an unrecovered write-tool argument error and aim to bring the count below **9/180 (5.0%)** on the same trials.
 
 ## 4. Frozen manifest (Gate 4)
 - target model `acme-agent-8b-2026-10-01`, simulator `usersim-ref-2026-08-20`
